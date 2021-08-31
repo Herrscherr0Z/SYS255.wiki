@@ -1,1 +1,3 @@
-Welcome to the SYS255 wiki!
+# Joshua's Tech Journal
+## Course Journal
+* [[SYS255]]
