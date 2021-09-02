@@ -1,1 +1,1 @@
-In the start of the lab we had to power on the windows server in addition to the Windows VM and Firewall
+In the start of the lab we had to power on the Windows Server in addition to the Windows VM and Firewall. Once in the Windows Server (ad01) we began to configure the Server Manager's Local Server, which was just configuring the computer name, 
