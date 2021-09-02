@@ -1,0 +1,1 @@
+In the start of the lab we had to power on the windows server in addition to the Windows VM and Firewall
