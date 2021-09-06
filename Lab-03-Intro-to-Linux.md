@@ -4,6 +4,7 @@ After setting up the default settings we had to add a privileged user via the fo
 * useradd -mk /etc/skel -s /bin/bash -d /home/joshua -G wheel joshua (or jleon)
 
 **The following are commands that were used but broken down and explained.**
+
 *useradd: Program to add new users
 *-mk /etc/skel: Copy the contents of the directory /etc/skel to the new user's home directory.
 *-s /bin/bash:  The shell for the user.  The “shell” is equivalent to “cmd.exe” on Windows.
