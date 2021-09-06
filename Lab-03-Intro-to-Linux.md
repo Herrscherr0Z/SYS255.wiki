@@ -1,6 +1,7 @@
 In this lab we went over our introduction to linux. In the beginning of this lab I was very conflicted with what I had to do in order to continue the steps, I had to restart my password as an example. In this lab we had to set up our dhcp server thankfully there was a video that helped us with setting up the default settings for the dhcp server such as IP address, DNS etc. (https://drive.google.com/file/d/159rkSPeDkNa1tEDCzLfifZNbSoiXVGUq/view).
 
-After setting up the default settings we had to add a privileged user via the following command.
+**After setting up the default settings we had to add a privileged user via the following command**
+
 * useradd -mk /etc/skel -s /bin/bash -d /home/joshua -G wheel joshua (or jleon)
 
 **The following are commands that were used but broken down and explained.**
