@@ -21,3 +21,5 @@ In this lab we went over our introduction to linux. In the beginning of this lab
 **To change the password for the user run**
 
 passwd joshua (<- the username)
+
+After adding the new user we had to run a series of commands that helped us become more familiar with the linux command line. Can be viewed here: https://docs.google.com/document/d/1uwrsjNNoNwzUyPRtxct148qUBpoBRzCyMIc4U3JVUKY/edit) 
