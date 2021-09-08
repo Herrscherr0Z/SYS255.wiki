@@ -32,4 +32,4 @@ After adding the new user we had to run a series of commands that helped us beco
 
 *w: Shows who is logged on and what they are doing.
 
-*man df: Displays user manual about anything related to disk storage (man is user manual & df is to check disk space) and to quit press "q"
+*man df: Displays user manual about anything related to disk storage (man is user manual (new BFF) & df is to check disk space) and to quit press "q"
