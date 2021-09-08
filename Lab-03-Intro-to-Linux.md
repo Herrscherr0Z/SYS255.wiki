@@ -25,7 +25,11 @@ passwd joshua (<- the username)
 After adding the new user we had to run a series of commands that helped us become more familiar with the linux command line. (Can be viewed here: https://docs.google.com/document/d/1uwrsjNNoNwzUyPRtxct148qUBpoBRzCyMIc4U3JVUKY/edit) 
 
 **More Commands**
+
 *df (type: df -h to see disk utilization.  Take note of the Size, Used, Use% and Mount on columns.)
+
 *free: This command will display information about the memory
+
 *w: Shows who is logged on and what they are doing.
+
 *man df: Displays user manual about anything related to disk storage (man is user manual & df is to check disk space) and to quit press "q"
