@@ -7,7 +7,7 @@
 
 * for elevated command use "sudo" or to keep it permanent "sudo -i"
 
-Now we begin to install the dhcp services via the **sudo yum install dhcp** command
+Now we begin to install the dhcp services via the **sudo yum install dhcp** command (documentation for vi: https://www.computerhope.com/unix/uvi.htm)
 
 Throughout the lab we had to edit a config file and then start up our dhcp services.
 
