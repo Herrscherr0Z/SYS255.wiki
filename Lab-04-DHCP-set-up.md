@@ -24,4 +24,6 @@ After this we had to configure the Firewall to allow incoming DHCP requests.
 
 When finished we typed exit until it closed the application thus terminating the SSH connection. Finally we can test the connection by heading into our network adapter properties and setting it to automatically obtain an IP address. (documentation of this lab can be found here: https://docs.google.com/document/d/1ku0db5PQRJ2nfBQYAvXXgswua-G9PUJRF1D6mUND5os/edit#heading=h.gjdgxs)
 
+And we can verify that everything is connected through the following documentation: https://docs.google.com/document/d/1jTDgMDGUFGi_YOy6Rb2meYkMj9JfCPcC1eHja1ZO6Vw/edit
+
 
