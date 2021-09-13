@@ -10,7 +10,7 @@ SID - Security Identifier
 
 Users, Groups, Computers, Objects = AD
 
-Commands: 
+Commands: (powershell or cmd)
 
 Group policy management - edits group policy on a server to apply to other machines
 
