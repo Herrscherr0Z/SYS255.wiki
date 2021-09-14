@@ -16,9 +16,9 @@ Group policy management - edits group policy on a server to apply to other machi
 
 gpedit - edits group policy on a local machine
 
-port 445 (TCP, UDP)
-
 gpresult /r - displays applied group policy objects
 
 rsop.msc (Resultant Set of policy) - displays applied group policy settings graphically
+
+port 445 (TCP, UDP)
 
