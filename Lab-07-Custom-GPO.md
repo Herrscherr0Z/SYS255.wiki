@@ -6,20 +6,20 @@ Essentially we had to create two files names LastLogon.ps1 and LastLogon.bat whi
 
 The code for those files are listed below:
 
-### **LastLogon.ps1:** 
+### **LastLogon.ps1:
 
-**#Get the userprofile environment variable
+#Get the userprofile environment variable
 $user = $ENV:USERPROFILE
 
 #Get Current date and time
 $theTime = Get-Date
 
 #Write a message with the time to a file as a string
-echo "You logged in at: $theTime" | Out-File -Encoding ASCII -Append -FilePath "$user\Desktop\Login-time.txt"**
+echo "You logged in at: $theTime" | Out-File -Encoding ASCII -Append -FilePath "$user\Desktop\Login-time.txt"
 
 ### **.Bat file**
 
-**cmd /c start %windir%\System32\WindowsPowershell\v1.0\powershell.exe -windowstyle hidden -ExecutionPolicy Bypass -file "%~dp0LastLogon.ps1"**
+cmd /c start %windir%\System32\WindowsPowershell\v1.0\powershell.exe -windowstyle hidden -ExecutionPolicy Bypass -file "%~dp0LastLogon.ps1"
 
 ## Making the custom GPO
 
