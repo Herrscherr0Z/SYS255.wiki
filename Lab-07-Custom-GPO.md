@@ -6,7 +6,7 @@ Essentially we had to create two files names LastLogon.ps1 and LastLogon.bat whi
 
 The code for those files are listed below:
 
-### **LastLogon.ps1:
+### LastLogon.ps1:
 
 #Get the userprofile environment variable
 $user = $ENV:USERPROFILE
