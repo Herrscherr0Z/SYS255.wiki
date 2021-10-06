@@ -4,6 +4,8 @@
 
 **lsof -i -n**
 
+## Mail Server setup
+
 In this lab we learned how to set up a **Mail Server!**
 
 With the following video:
