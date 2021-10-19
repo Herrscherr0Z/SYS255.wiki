@@ -4,3 +4,7 @@ So, in order to do that, we were tasked with only using AD02 to configure the ne
 
 Afterwords I checked if the server was working and it was successful, the DHCP server set up was more self explanatory since it was much of the information we already knew based of the previous DHCP server set up lab.
 
+Screenshots are linked below:
+
+[DHCPdown_LeonMejia](https://docs.google.com/document/d/1Sq_ctlHmJkMToAIF-pRHvF37xEoBS7JpSeOBO-UzvCo/edit)
+
