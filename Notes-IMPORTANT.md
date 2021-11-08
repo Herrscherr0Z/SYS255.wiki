@@ -40,7 +40,7 @@ Example: tmp/ relative path (usually typed when you're in the previous directory
 
 **cd~/** will take you to the root of your home directory
 
-webmin is a GUI version that you can do everything within the last few weeks in a Graphical user interface format
+**webmin** is a GUI version that you can do everything within the last few weeks in a Graphical user interface format
 
-
+there is also **usermin** which is for users
 
