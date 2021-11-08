@@ -36,7 +36,7 @@ command **which** tells you where a file is being executed
 
 **tmp/** is where temporary files are stored, when you reboot they will be deleted 
 
-Example: tmp/ relative path (usually typed when youre in the previouse directory so its easily accessed) /tmp/ absolute path (you would type the whole directory out)
+Example: tmp/ relative path (usually typed when you're in the previous directory so its easily accessed) /tmp/ absolute path (you would type the whole directory out)
 
 **cd~/** will take you to the root of your home directory
 
