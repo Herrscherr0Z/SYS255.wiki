@@ -13,6 +13,7 @@ Ctrl + Z will **pause** a process
 Make sure you're always saving periodically when scripting and try not to click ctrl + Z if anything, to solve this press **%1** or **fg** 
 
 **cd /** is the root of the file system
+**cd ~/** = home directory
 
 ls -lrt 
 
@@ -44,3 +45,4 @@ Example: tmp/ relative path (usually typed when you're in the previous directory
 
 there is also **usermin** which is for users
 
+**file command** will tell you the mind type or the type of file in your system.
