@@ -29,4 +29,5 @@ And we can verify that everything is connected through the following documentati
 ## Other
 
 * Documentation for vi: https://www.computerhope.com/unix/uvi.htm
+* PDF version: https://drive.google.com/file/d/1hrAfY0w2LfSnITciAYyRdj3t52Bq4E8i/view?usp=sharing 
 
