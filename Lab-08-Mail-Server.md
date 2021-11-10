@@ -19,6 +19,7 @@ I learned how to do advanced research through google to help focus on looking fo
 The Documentation I used was from the CentOS website:
 
 [Postfix Set-up](https://wiki.centos.org/HowTos/postfix)
+
 PDF Version (ADMIN): https://drive.google.com/file/d/1M9aPreo901unkwrEJgXw6mird5WxGeng/view?usp=sharing
 
 This helped me out a lot and essentially, everything is in that website.
