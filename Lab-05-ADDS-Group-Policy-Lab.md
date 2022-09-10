@@ -12,7 +12,7 @@ In this lab we had to...
 
 The majority of the lab underwent in our domain controller, which we first had to open up our Active directory Users and computers (tool).
 
-From there we needed to create our new OU (named SYS255) and add three OUs wihtin it (being 'Accounts', 'Computers' and 'Groups'). We then had created three users, then we had to drag our wks01 from yourname.local\Computers OU to SYS255\Computers OU. Finally we then added a global security group within the 'Groups' OU called 'custom-desktop' with two of the users (use defaults).
+From there we needed to create our new OU (named SYS255) and add three OUs within it (being 'Accounts', 'Computers' and 'Groups'). We then had created three users, then we had to drag our wks01 from yourname.local\Computers OU to SYS255\Computers OU. Finally we then added a global security group within the 'Groups' OU called 'custom-desktop' with two of the users (use defaults).
 
 Afterwords we went into Group Policy Management (tool) to define some User level settings. We went into the SYS255 OU and created a new group policy named sys255.
 
